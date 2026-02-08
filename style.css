@@ -1,0 +1,38 @@
+.color{
+    color:#9733EE
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.practice {
+  align-items: center;
+  justify-content: space-around;
+}
+
+
+.btn-color{
+    background-color: #5E5CE6;
+}
+
+.btn-primary{
+    background-color: #5E5CE6;
+}
+
+.bg-color{
+    background-color: #F3F6FD;
+}
+
+.btn-color{
+    background: linear-gradient(to right,  #4776E6, #8E54E9);
+  border-radius: 15px;
+  width: 10%;
+  gap: 10%;
+}
+
+.move-right{
+    margin-left:40px ;
+}
